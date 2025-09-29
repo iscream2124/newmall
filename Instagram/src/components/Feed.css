@@ -1,0 +1,93 @@
+.feed {
+  background-color: white;
+}
+
+.stories {
+  display: flex;
+  padding: 16px 0;
+  border-bottom: 1px solid #dbdbdb;
+  overflow-x: auto;
+  gap: 16px;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.stories::-webkit-scrollbar {
+  display: none;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 66px;
+  cursor: pointer;
+}
+
+.story-avatar {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 2px solid #dbdbdb;
+  padding: 2px;
+  position: relative;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.story-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: white;
+}
+
+.your-story {
+  background: #fafafa;
+  border: 2px solid #dbdbdb;
+}
+
+.add-story {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  color: #0095f6;
+  font-weight: 300;
+}
+
+.story-username {
+  font-size: 12px;
+  color: #262626;
+  margin-top: 4px;
+  text-align: center;
+  max-width: 66px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.posts {
+  background-color: white;
+}
+
+@media (max-width: 614px) {
+  .stories {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  
+  .story {
+    min-width: 60px;
+  }
+  
+  .story-avatar {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .story-username {
+    max-width: 60px;
+  }
+}

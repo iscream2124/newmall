@@ -1,0 +1,12 @@
+.App {
+  max-width: 614px;
+  margin: 0 auto;
+  background-color: white;
+  min-height: 100vh;
+}
+
+@media (max-width: 614px) {
+  .App {
+    max-width: 100%;
+  }
+}
